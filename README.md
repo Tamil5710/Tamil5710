@@ -1,175 +1,110 @@
-<h1 align="center">Hey 👋, I'm Tamilarasan</h1>
+# Hi there, I'm Tamilarasan S 👋
+
+### 🎓 Computer Science Engineering Student | Full-Stack Developer | UI/UX Designer
+
+I'm a passionate student developer who loves building modern web applications and designing intuitive user experiences. I enjoy exploring new technologies, solving problems, and turning creative ideas into practical digital solutions.
+
+- 🎓 BE Computer Science Engineering – Jai Shriram College of Engineering, Tirupur
+- 💻 Interested in Full-Stack Development and UI/UX Design
+- 🎨 Creating clean, responsive, and user-friendly interfaces
+- 🌱 Currently learning and improving my development skills
+- 🤝 Department Placement Coordinator (2025–2027)
+- 🚀 Always ready to learn, build, and collaborate.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Frontend Development
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### UI/UX Design
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+- Wireframing
+- Prototyping
+- UI Design
+- Responsive Design
+
+### Tools & Technologies
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Smart Governance Complaint System
+- Developed a MERN Stack complaint management application.
+- Implemented user authentication and complaint submission.
+- Added complaint status tracking.
+
+### 2. E-Commerce Shopping Application
+- Designed modern shopping interfaces.
+- Created product listing, search, cart, and checkout screens.
+- Developed interactive prototypes and reusable UI components using Figma.
+- Focused on usability and consistent design.
+
+---
+
+## 💼 Internship & Training
+
+- **NXTLOGIC Solutions, Coimbatore** – 10-Day Web Development Training.
+- **NEWMAK Technologies, Erode** – 7-Day UI/UX Design Training.
+- **Novitech R&D Pvt. Ltd.** – Online Front-End and UI/UX Design Training.
+- **ALTALYA Solutions Pvt. Ltd.** – Full-Stack Development In-Plant Training.
+
+---
+
+## 🏆 Certifications & Achievements
+
+- Cloud Computing – NPTEL (2025)
+- Programming in Java – Infosys Springboard (2025)
+- Google Cloud Study Jam – GDG (2025)
+- Birds Detection System – Nova 2K24 (2024)
+- Build with AI Workshop – Google Developer Groups (GDG)
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <strong>Full-Stack Developer  • UI/UX Designer</strong>
+  <img src="https://github-readme-stats.vercel.app/api?username=Tamil5710&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tamil5710&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
 <p align="center">
-  Building + Learning + Coding + Shipping 🚀
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Tamil5710&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/Tamil5710?label=Followers&style=flat" alt="Followers" />
+  <img src="https://streak-stats.demolab.com?user=Tamil5710&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
+## 🌐 Connect With Me
 
----
-
-<h2 align="center">🛠️ Tech Stack</h2>
-
-<p align="center">
-  <img
-    src="https://skillicons.dev/icons?i=java,javascript,html,css,react,vite,tailwind,nodejs,express,mongodb,mysql,git,github,vscode&perline=14&size=10"
-    alt="Tech Stack"
-  />
-</p>
-
-<h2 align="center">📈 Contribution Activity</h2>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Tamil5710&theme=tokyo-night&hide_border=true&area=true&height=180"
-    alt="Contribution Activity"
-    width="100%"
-  />
+<p align="left">
+<a href="https://github.com/Tamil5710">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/s-tamilarasan-058a12289">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:tamilmarri9@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 </p>
 
 ---
 
-<h2 align="center">📌 GitHub Overview</h2>
+### 💡 My Developer Philosophy
 
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tamil5710&theme=tokyonight"
-    alt="GitHub Overview"
-  />
-</p>
+**"Building. Learning. Designing. Improving. Repeating."**
 
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <img
-        src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tamil5710&theme=tokyonight"
-        alt="Languages by Repository"
-        width="100%"
-      />
-    </td>
-
-```
-<td width="50%" align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Tamil5710&theme=tokyonight"
-    alt="Languages by Commit"
-    width="100%"
-  />
-</td>
-```
-
-  </tr>
-</table>
-
----
-
-<h2 align="center">🚀 Featured Projects</h2>
-
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" align="center">
-
-### 🧺 Laundry Management App
-
-A web application for managing laundry-related operations and workflows.
-
-**Focus:** Full-Stack Development
-
----
-### 🎓 Student Information & Management System
-
-A system designed to manage student, program, degree, course, and academic information.
-
-**Focus:** Software Development & Database Management
-
-
-
-  </tr>
-
-  <tr>
-    <td width="50%" align="center">
-
----
-### 🏛️ Smart Governance Complaint System
-
-A platform for submitting and managing public complaints through a digital workflow.
-
-**Focus:** React & Full-Stack Development
-
----
-
-### 📝 Online Examination System
-
-An examination platform with student and administrator workflows.
-
-**Focus:** React & Application Development
-
-
-
-  </tr>
-
-  <tr>
-    <td width="50%" align="center">
-
-  ### 📱 Social Media Dashboard
-
-A dashboard interface for monitoring social media activity and content.
-
-**Focus:** React & UI Development
-
----
-
-### 🍔 Food Delivery Web Application
-
-A food-delivery application inspired by modern food ordering platforms.
-
-**Focus:** Full-Stack Web Development
-
-
-
-  </tr>
-
-  <tr>
-    <td width="50%" align="center">
-
-  ### 🎟️ Ticket Booking Website
-
-A web application for managing ticket booking workflows.
-
-**Focus:** Web Development
-
----
-
-### 🎓 College Admission Management System
-
-A digital admission workflow for managing student application information.
-
-**Focus:** Web Development & Database Management
-
-
-  </tr>
-</table>
-
----
-<p align="center">
-  <i>Building • Learning • Coding • Shipping</i>
-</p>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
-
-
-please visit this https://mahat-labs-website--tamilarasan5710.replit.app
-https://business-website-dev-yokj.bolt.host
- this ok but u can add new design in this code
+⭐ Thanks for visiting my GitHub profile! Feel free to explore my repositories and connect with me.
